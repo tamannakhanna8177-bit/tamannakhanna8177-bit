@@ -4,7 +4,7 @@
 
 💻 BCA Student | 🌱 Tech Learner | 🚀 Future Developer  
 
-✨ Passionate about Coding, AI & Content Creation ✨
+✨ Passionate about Coding, AI & learning new skills✨
 
 </div>
 
