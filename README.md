@@ -48,9 +48,7 @@
 - Interactive charts & filters
 - Beginner analytics project
 
-### 💻 Python Mini Projects
-- Calculator
-- Quiz App
+### 💻 Python Mini Project
 - Student Management System
 
 ### 🌐 Portfolio Website
@@ -77,10 +75,6 @@
 
 <a href="https://linkedin.com/in/YOUR_LINK">
 <img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-
-<a href="https://instagram.com/YOUR_USERNAME">
-<img src="https://skillicons.dev/icons?i=instagram" />
 </a>
 
 <a href="https://github.com/YOUR_USERNAME">
